@@ -1,4 +1,6 @@
-### Olá, eu sou o Lucas 👋
+### Oi, eu sou o Lucas 👋 Tudo bem?
+![Badge de Tecnologias](https://img.shields.io/badge/Conhecimentos-HTML5%2FCSS3%2FJS-blue)
+![Badge de Status](https://img.shields.io/badge/Status-Ativo-green)
 
 <!--
 **llucascpereira/llucascpereira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -15,7 +17,9 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-- Sou desenvolvedor web com foco em Front End. Apesar de entender um pouco das outras áreas, como UI/UX, Back End, Banco de dados... Além de conhecimentos em HTML, CSS, JavaScript, Python, Java e Git, entre outros.
-- Atualmente, estou focando meus estudos no PSCPP (Processo Seletivo à Categoria de Praticante de Prático) e na melhoria do meu canal na Twitch. Também continuo estudando programação, desenvolvendo um site pessoal no qual, de vez em quando, adiciono funcionalidades que fazem sentido para meus estudos.
-- No passado, dei aulas de programação e robótica para crianças de 6 a 15 anos. Também desenvolvi 5 sites e trabalhei bastante com helpdesk
+- Sou **desenvolvedor web com foco em Front End** formado em Engenharia de Cumputação com Pós graduação em Engenharia Industrial 4.0. Contudo também entendo um pouco des outras áreas, como UI/UX, Back End, Banco de dados, Robótica, jogos, e mais algumas outras.
+- Atualmente, estou focando meus estudos no PSCPP (Processo Seletivo à Categoria de Praticante de Prático) e na melhoria do meu canal de estudos. Também continuo estudando programação, desenvolvendo um site pessoal no qual, de vez em quando, adiciono funcionalidades que fazem sentido para meus estudos e **sites vitrines** para quem precisar.
+- Ministrei aulas de programação e robótica para crianças de 6 a 15 anos. Também desenvolvi 5 sites e trabalhei bastante com helpdesk.
 - Gosto muito de trabalhar com Front End e estou sempre procurando melhorar. Estou disponível para oportunidades de trabalho ou parcerias.
+
+[LinkedIn](https://linkedin.com/in/llucascpereira)
