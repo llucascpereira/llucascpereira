@@ -37,14 +37,6 @@ Sou apaixonado por transformar código em interfaces intuitivas, funcionais e ce
 
 ---
 
-### 📊 Estatísticas do GitHub
-
-<p align="left">
-  <img height="165em" src="https://streak-stats.demolab.com?user=llucascpereira&theme=tokyonight&hide_border=false"/>
-</p>
-
----
-
 ### 📫 Vamos nos conectar?
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/llucascpereira)
